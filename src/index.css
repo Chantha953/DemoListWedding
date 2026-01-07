@@ -1,0 +1,48 @@
+.title{
+   font-family: "Moul", serif;
+   /* text-shadow: 0px 2px 6px gold; */
+}
+.bg-finger {
+  pointer-events: none;
+}
+.finger{
+   pointer-events: none;
+}
+.controllFinger:hover .bg-finger {
+  animation: spin 2s linear infinite;
+  filter: drop-shadow(0px 0px 10px gold);
+}
+.footer{
+   font-family: "Freehand", cursive;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.fontStyle{
+  font-family: "Freehand", "Poppins", sans-serif;
+}
+.btnControlData button{
+  font-size: 13px;
+  margin-right: 10px;
+}
+.titleFormData{
+  font-family: "Moul", serif;
+}
+.bg-FormData{
+  background-color: #0000004e;
+}
+.scaleOut {
+ animation: scaleOut 0.4s linear; 
+}
+@keyframes scaleOut {
+  from{
+    transform: rotateX(100deg);
+    opacity: 0;
+  }
+  to{
+    transform: rotateX(0deg);
+    opacity: 1;
+  }
+}
